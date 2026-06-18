@@ -1,16 +1,49 @@
-## Hi there 👋
+# Hi, I'm Harisudhan 👋
 
-<!--
-**Harisudhan22/Harisudhan22** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 2nd Year Artificial Intelligence Student  
+📍 Nallur, Puducherry, India
 
-Here are some ideas to get you started:
+## 🚀 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🤖 Studying Artificial Intelligence
+- 💻 Building Web Projects with HTML, CSS & JavaScript
+- 🐍 Currently learning Python
+- 📚 Exploring Machine Learning and Data Structures
+- 🌱 Growing my skills through projects and practice
+
+## 🛠️ Skills
+
+### Frontend
+- HTML5
+- CSS3
+- JavaScript
+
+### Tools
+- Git
+- GitHub
+- VS Code
+
+### Learning
+- Python
+- Machine Learning
+- Artificial Intelligence
+
+## 📂 Projects
+
+- Portfolio Website
+- Weather App
+- To-Do List App
+- Calculator
+- JavaScript Mini Projects
+
+## 🎯 Goals
+
+- Build 10+ Real Projects
+- Learn React.js
+- Learn Machine Learning
+- Contribute to Open Source
+- Secure an Internship
+
+## 📫 Connect With Me
+
+- GitHub: Harisudhan22
